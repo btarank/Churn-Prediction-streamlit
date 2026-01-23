@@ -1,4 +1,6 @@
 .ipynb_checkpoints/
 desktop.ini
 __pycache__/
+*.pkl
+__pycache__/
 
